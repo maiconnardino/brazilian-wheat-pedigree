@@ -48,5 +48,8 @@ Please cite the accompanying article. A complete bibliographic reference and DOI
 
 ## Contact
 
-Maicon Nardino, Universidade Federal de Viçosa, Brazil.
+Prof. Dr. Maicon Nardino  
+Federal University of Viçosa (UFV), Brazil  
+Wheat Breeding Program  
+Email: [nardino@ufv.br](mailto:nardino@ufv.br)
 
